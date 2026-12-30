@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="فروش عمده کتونی یحیی؛ ثبت سفارش عمده کتونی نیوبالانس و آسیکس">
+<title>64407725</title>
+<style>
+:root{--blue:#123c78;--blue2:#1d5bb0;--ink:#17243a;--muted:#68758a;--bg:#f4f7fb;--line:#e1e8f1;--white:#fff}
+*{box-sizing:border-box}body{margin:0;font-family:Tahoma,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.8}
+.wrap{width:min(1060px,92%);margin:auto}
+header{background:var(--white);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:13px 0}
+.brand{font-weight:900;color:var(--blue);font-size:19px}
+.nav a{color:var(--blue);text-decoration:none;font-weight:bold}
+.hero{margin:24px auto;background:linear-gradient(135deg,#102f61,#2467bd);color:white;border-radius:22px;padding:34px 25px}
+.hero h1{font-size:clamp(24px,5vw,38px);margin:0 0 8px}
+.hero p{margin:0 0 18px;color:#e5efff}
+.btn{display:inline-block;background:#fff;color:var(--blue);padding:10px 18px;border-radius:11px;text-decoration:none;font-weight:bold;border:0;cursor:pointer;font:inherit}
+section{margin:26px 0}.section-title{font-size:23px;margin:0 0 14px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
+.product,.panel{background:var(--white);border:1px solid var(--line);border-radius:17px;padding:17px}
+.photo{height:150px;border-radius:12px;background:linear-gradient(135deg,#eaf1fb,#d9e6f8);display:grid;place-items:center;color:#47658e;font-weight:bold;margin-bottom:12px}
+.product h3{margin:4px 0;font-size:19px}.muted{color:var(--muted);font-size:14px}
+.tag{display:inline-block;background:#edf4ff;color:var(--blue);padding:3px 9px;border-radius:20px;font-size:12px;margin:5px 0}
+form{display:grid;gap:12px}
+label{font-weight:bold;font-size:14px}
+input,select,textarea{width:100%;padding:12px;border:1px solid #cfd9e6;border-radius:10px;font:inherit;background:#fff;color:var(--ink)}
+textarea{min-height:90px;resize:vertical}
+.submit{background:var(--blue2);color:white;border:0;border-radius:11px;padding:13px;font:inherit;font-weight:bold;cursor:pointer}
+.note{font-size:13px;color:var(--muted);margin:8px 0 0}
+footer{text-align:center;padding:24px 0;color:var(--muted);font-size:13px}
+@media(max-width:600px){.grid{grid-template-columns:1fr}.hero{padding:25px 19px}.nav{align-items:flex-start}.brand{font-size:16px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <div class="brand">تولیدی کتونی یحیی</div>
+  <div style="text-align:left"><a href="#order">ثبت سفارش عمده</a><div style="font-size:13px;color:#68758a">تماس و واتساپ: ۰۹۹۲۳۱۲۱۲۸۹</div></div>
+</div></header>
+<main class="wrap">
+  <div class="hero">
+    <h1>خرید عمده کتونی</h1>
+    <p>مدل‌های متنوع کتونی با امکان ثبت سفارش عمده و هماهنگی مستقیم.</p>
+    <a class="btn" href="#order">ثبت سفارش</a>
+  </div>
+
+  <section>
+    <h2 class="section-title">محصولات</h2>
+    <div class="grid">
+      <article class="product">
+        <div class="photo">محل قرارگیری عکس نیوبالانس</div>
+        <h3>کتونی نیوبالانس</h3>
+        <span class="tag">فروش عمده</span>
+        <div class="muted">برای مشاهده رنگ‌بندی و موجودی، سفارش خود را ثبت کنید.</div>
+      </article>
+      <article class="product">
+        <div class="photo">محل قرارگیری عکس آسیکس</div>
+        <h3>کتونی آسیکس</h3>
+        <span class="tag">فروش عمده</span>
+        <div class="muted">برای مشاهده رنگ‌بندی و موجودی، سفارش خود را ثبت کنید.</div>
+      </article>
+    </div>
+    <p class="note">حداقل سفارش پیشنهادی: ۱۰ جفت. قیمت و موجودی نهایی هنگام هماهنگی تأیید می‌شود.</p>
+  </section>
+
+  <section id="order">
+    <div class="panel">
+      <h2 class="section-title">فرم ثبت سفارش عمده</h2>
+      <form id="orderForm">
+        <div><label for="customer">نام خریدار / فروشگاه</label><input id="customer" required placeholder="نام شما یا فروشگاه"></div>
+        <div><label for="phone">شماره تماس</label><input id="phone" required inputmode="tel" placeholder="شماره تماس خریدار"></div>
+        <div><label for="city">شهر</label><input id="city" required placeholder="مثلاً تهران"></div>
+        <div><label for="model">مدل موردنظر</label>
+          <select id="model"><option>نیوبالانس</option><option>آسیکس</option><option>هر دو مدل</option></select>
+        </div>
+        <div><label for="qty">تعداد جفت</label><input id="qty" type="number" min="10" step="1" value="10" required></div>
+        <div><label for="details">توضیحات سفارش (سایز، رنگ و ...)</label><textarea id="details" placeholder="سایزبندی یا توضیحات دیگر"></textarea></div>
+        <button class="submit" type="submit">ارسال سفارش در واتساپ</button>
+      </form>
+      <p class="note">با زدن دکمه، متن سفارش در واتساپ باز می‌شود تا آن را ارسال کنید. سفارش تا زمان ارسال پیام، ثبت نهایی نمی‌شود.</p>
+    </div>
+  </section>
+</main>
+<footer>تولیدی کتونی یحیی | فروش عمده کتونی<br>شماره تماس و واتساپ: ۰۹۹۲۳۱۲۱۲۸۹</footer>
+<script>
+document.getElementById('orderForm').addEventListener('submit',function(e){
+  e.preventDefault();
+  const v=id=>document.getElementById(id).value.trim();
+  const qty=Number(v('qty'));
+  if(qty<10){alert('حداقل تعداد سفارش ۱۰ جفت است.');return;}
+  const msg=
+`سلام، برای خرید عمده کتونی سفارش دارم.
+نام خریدار/فروشگاه: ${v('customer')}
+شماره تماس: ${v('phone')}
+شهر: ${v('city')}
+مدل: ${v('model')}
+تعداد: ${qty} جفت
+توضیحات: ${v('details') || 'ندارد'}`;
+  window.open('https://wa.me/989923121289?text='+encodeURIComponent(msg),'_blank');
+});
+</script>
+</body>
+</html>
